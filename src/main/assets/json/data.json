@@ -1,0 +1,359 @@
+{
+  "Category": {
+    "Coffee": [
+      {
+        "name": "아메리카노",
+        "price": 2000,
+        "img": "@drawable/americano",
+        "option": [
+          {
+            "option_type": "온도",
+            "values": [
+              "Hot",
+              "Iced"
+            ],
+            "min_count": 1,
+            "max_count": 1
+          },
+          {
+            "option_type": "크기",
+            "values": [
+              "Small",
+              "Medium",
+              "Large"
+            ],
+            "min_count": 1,
+            "max_count": 1
+          },
+          {
+            "option_type": "샷 추가",
+            "values": [
+              "1 샷",
+              "2 샷"
+            ],
+            "min_count": 0,
+            "max_count": 1
+          }
+        ]
+      },
+      {
+        "name": "바닐라 라떼",
+        "price": 3000,
+        "img": "@drawable/banila_latte",
+        "option": [
+          {
+            "option_type": "온도",
+            "values": [
+              "Hot",
+              "Iced"
+            ],
+            "min_count": 1,
+            "max_count": 1
+          },
+          {
+            "option_type": "크기",
+            "values": [
+              "Small",
+              "Medium",
+              "Large"
+            ],
+            "min_count": 1,
+            "max_count": 1
+          },
+          {
+            "option_type": "샷 추가",
+            "values": [
+              "1 샷",
+              "2 샷",
+              "바닐라 시럽 추가"
+            ],
+            "min_count": 0,
+            "max_count": 2
+          }
+        ]
+      },
+      {
+        "name": "(아이스)달고나 라떼",
+        "price": 3500,
+        "img": "@drawable/dalgona_latte",
+        "option": [
+          {
+            "option_type": "크기",
+            "values": [
+              "Small",
+              "Medium",
+              "Large"
+            ],
+            "min_count": 1,
+            "max_count": 1
+          },
+          {
+            "option_type": "샷 추가",
+            "values": [
+              "1 샷",
+              "2 샷"
+            ],
+            "min_count": 0,
+            "max_count": 1
+          }
+        ]
+      }
+    ],
+    "Non Coffee": [
+      {
+        "name": "초콜릿 라떼",
+        "price": 3000,
+        "img": "@drawable/chocolate_latte",
+        "option": [
+          {
+            "option_type": "온도",
+            "values": [
+              "Hot",
+              "Iced"
+            ],
+            "min_count": 1,
+            "max_count": 1
+          },
+          {
+            "option_type": "농도",
+            "values": [
+              "연하게",
+              "보통",
+              "진하게"
+            ],
+            "min_count": 1,
+            "max_count": 1
+          },
+          {
+            "option_type": "크기",
+            "values": [
+              "Small",
+              "Medium",
+              "Large"
+            ],
+            "min_count": 1,
+            "max_count": 1
+          },
+          {
+            "option_type": "휘핑 추가",
+            "values": [
+              "휘핑 추가"
+            ],
+            "min_count": 0,
+            "max_count": 1
+          }
+        ]
+      },
+      {
+        "name": "녹차 라떼",
+        "price": 3000,
+        "img": "@drawable/green_latte",
+        "option": [
+          {
+            "option_type": "농도",
+            "values": [
+              "연하게",
+              "보통",
+              "진하게"
+            ],
+            "min_count": 1,
+            "max_count": 1
+          },
+          {
+            "option_type": "크기",
+            "values": [
+              "Small",
+              "Medium",
+              "Large"
+            ],
+            "min_count": 1,
+            "max_count": 1
+          }
+        ]
+      },
+      {
+        "name": "아이스 티",
+        "price": 2000,
+        "img": "@drawable/ice_tea",
+        "option": [
+          {
+            "option_type": "농도",
+            "values": [
+              "연하게",
+              "보통",
+              "진하게"
+            ],
+            "min_count": 1,
+            "max_count": 1
+          },
+          {
+            "option_type": "크기",
+            "values": [
+              "Small",
+              "Medium",
+              "Large"
+            ],
+            "min_count": 1,
+            "max_count": 1
+          }
+        ]
+      }
+    ],
+    "Dessert": [
+      {
+        "name": "딸기 케이크",
+        "price": 3000,
+        "img": "@drawable/strawberry_cake",
+        "option": [
+          {
+            "option_type": "재료 추가",
+            "values": [
+              "생크림 추가",
+              "딸기 추가"
+            ],
+            "min_count": 0,
+            "max_count": 2
+          }
+        ]
+      },
+      {
+        "name": "초콜릿 케이크",
+        "price": 3000,
+        "img": "@drawable/chocolate_cake",
+        "option": [
+          {
+            "option_type": "재료 추가",
+            "values": [
+              "초콜릿 시럽 추가",
+              "초콜릿 칩 추가"
+            ],
+            "min_count": 0,
+            "max_count": 2
+          }
+        ]
+      },
+      {
+        "name": "쿠키",
+        "price": 2000,
+        "img": "@drawable/cookie",
+        "option": [
+          {
+            "option_type": "양 추가",
+            "values": [
+              "5개 추가",
+              "10개 추가"
+            ],
+            "min_count": 0,
+            "max_count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "option_data": {
+    "Hot": {
+      "price": 0,
+      "img": "@drawable/hot_coffee"
+    },
+    "Iced": {
+      "price": 0,
+      "img": "@drawable/ice"
+    }, 
+    "1 샷": {
+      "price": 500,
+      "img": "@drawable/coffee_shot"
+    },
+    "2 샷": {
+      "price": 800,
+      "img": "@drawable/coffee_shot"
+    },
+    "없음": {
+      "price": 0,
+      "img": "@drawable/x"
+
+    },
+    "두유": {
+      "price": 500,
+      "img": "@drawable/bean_milk"
+
+    },
+    "Small": {
+      "price": 0,
+      "img": "@drawable/small_size"
+
+    },
+    "Medium": {
+      "price": 500,
+      "img": "@drawable/medium_size"
+
+    },
+    "Large": {
+      "price": 1000,
+      "img": "@drawable/large_size"
+
+    },
+    "바닐라 시럽 추가": {
+      "price": 500,
+      "img": "@drawable/banila_latte"
+
+    },
+    "연하게": {
+      "price": -500,
+      "img": "@drawable/hot_coffee2"
+
+    },
+    "보통": {
+      "price": 0,
+      "img": "@drawable/hot_coffee2"
+
+    },
+    "진하게": {
+      "price": 300,
+      "img": "@drawable/hot_coffee2"
+
+    },
+    "휘핑 추가": {
+      "price": 100,
+      "img": "@drawable/whipping_cream"
+
+    },
+    "생크림 추가": {
+      "price": 300,
+      "img": "@drawable/cream"
+
+    },
+    "딸기 추가": {
+      "price": 500,
+      "img": "@drawable/strawberry"
+
+    },
+    "초콜릿 시럽 추가": {
+      "price": 100,
+      "img": "@drawable/chocolate_syrup"
+    },
+    "초콜릿 칩 추가": {
+      "price": 300,
+      "img": "@drawable/chocolate_chip"
+
+    },
+    "5개 추가": {
+      "price": 500,
+      "img": "@drawable/cookie"
+
+    },
+    "10개 추가": {
+      "price": 1000,
+      "img": "@drawable/cookie"
+    }
+  },
+  "option_redundant": [
+    [
+      "1 샷",
+      "2 샷"
+    ],
+    [
+      "5개 추가",
+      "10개 추가"
+    ]
+  ]
+}
